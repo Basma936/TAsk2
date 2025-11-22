@@ -1,0 +1,30 @@
+.Div1{
+    border: 5px solid black;
+    margin: 20px;
+}
+ol{
+    padding-left: 20px;
+}
+.h1{
+    border-bottom: 5px solid red;
+}
+.h2{
+    border-bottom: 5px dashed blue;
+}
+.div1{
+    padding: 10px;
+    border: 5px solid red;
+    width: 380px;
+    margin: 20px;
+    display: inline-block;
+}
+.div2{
+    padding: 10px;
+    border: 5px dashed blue;
+    width: 380px;
+    margin: 20px;
+    display: inline-block;
+}
+p {
+    color: rgba(218, 133, 21, 0.816);
+}
